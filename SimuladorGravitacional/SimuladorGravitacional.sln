@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36401.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SimuladorGravitacional.UI", "SimuladorGravitacional.UI\SimuladorGravitacional.UI.csproj", "{6D085F16-4366-43D6-9024-59C5542D8E47}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SimuladorGravitacional.Common", "SimuladorGravitacional.Common\SimuladorGravitacional.Common.csproj", "{5790E2E8-C108-472E-BB3A-2042D0C88424}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SimuladorGravitacional.Services", "SimuladorGravitacional.Services\SimuladorGravitacional.Services.csproj", "{C76A1F17-6F60-45A3-A391-BA9B497349CB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6D085F16-4366-43D6-9024-59C5542D8E47}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6D085F16-4366-43D6-9024-59C5542D8E47}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6D085F16-4366-43D6-9024-59C5542D8E47}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6D085F16-4366-43D6-9024-59C5542D8E47}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5790E2E8-C108-472E-BB3A-2042D0C88424}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5790E2E8-C108-472E-BB3A-2042D0C88424}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5790E2E8-C108-472E-BB3A-2042D0C88424}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5790E2E8-C108-472E-BB3A-2042D0C88424}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C76A1F17-6F60-45A3-A391-BA9B497349CB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C76A1F17-6F60-45A3-A391-BA9B497349CB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C76A1F17-6F60-45A3-A391-BA9B497349CB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C76A1F17-6F60-45A3-A391-BA9B497349CB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {542D4DB4-4FD4-4F2A-A2EF-224B3C45DBBE}
+	EndGlobalSection
+EndGlobal

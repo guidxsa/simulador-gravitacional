@@ -1,0 +1,6 @@
+C:\Users\guird\OneDrive\Desktop\ProgAvanc\simulador-gravitacional\SimuladorGravitacional\SimuladorGravitacional.Common\bin\Debug\SimuladorGravitacional.Common.dll
+C:\Users\guird\OneDrive\Desktop\ProgAvanc\simulador-gravitacional\SimuladorGravitacional\SimuladorGravitacional.Common\bin\Debug\SimuladorGravitacional.Common.pdb
+C:\Users\guird\OneDrive\Desktop\ProgAvanc\simulador-gravitacional\SimuladorGravitacional\SimuladorGravitacional.Common\obj\Debug\SimuladorGravitacional.Common.csproj.AssemblyReference.cache
+C:\Users\guird\OneDrive\Desktop\ProgAvanc\simulador-gravitacional\SimuladorGravitacional\SimuladorGravitacional.Common\obj\Debug\SimuladorGravitacional.Common.csproj.CoreCompileInputs.cache
+C:\Users\guird\OneDrive\Desktop\ProgAvanc\simulador-gravitacional\SimuladorGravitacional\SimuladorGravitacional.Common\obj\Debug\SimuladorGravitacional.Common.dll
+C:\Users\guird\OneDrive\Desktop\ProgAvanc\simulador-gravitacional\SimuladorGravitacional\SimuladorGravitacional.Common\obj\Debug\SimuladorGravitacional.Common.pdb

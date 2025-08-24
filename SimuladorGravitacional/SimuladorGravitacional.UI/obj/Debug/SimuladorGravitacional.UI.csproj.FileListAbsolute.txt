@@ -1,0 +1,16 @@
+C:\Users\guird\OneDrive\Desktop\ProgAvanc\simulador-gravitacional\SimuladorGravitacional\SimuladorGravitacional.UI\bin\Debug\SimuladorGravitacional.UI.exe.config
+C:\Users\guird\OneDrive\Desktop\ProgAvanc\simulador-gravitacional\SimuladorGravitacional\SimuladorGravitacional.UI\bin\Debug\SimuladorGravitacional.UI.exe
+C:\Users\guird\OneDrive\Desktop\ProgAvanc\simulador-gravitacional\SimuladorGravitacional\SimuladorGravitacional.UI\bin\Debug\SimuladorGravitacional.UI.pdb
+C:\Users\guird\OneDrive\Desktop\ProgAvanc\simulador-gravitacional\SimuladorGravitacional\SimuladorGravitacional.UI\bin\Debug\SimuladorGravitacional.Common.dll
+C:\Users\guird\OneDrive\Desktop\ProgAvanc\simulador-gravitacional\SimuladorGravitacional\SimuladorGravitacional.UI\bin\Debug\SimuladorGravitacional.Services.dll
+C:\Users\guird\OneDrive\Desktop\ProgAvanc\simulador-gravitacional\SimuladorGravitacional\SimuladorGravitacional.UI\bin\Debug\SimuladorGravitacional.Common.pdb
+C:\Users\guird\OneDrive\Desktop\ProgAvanc\simulador-gravitacional\SimuladorGravitacional\SimuladorGravitacional.UI\bin\Debug\SimuladorGravitacional.Services.pdb
+C:\Users\guird\OneDrive\Desktop\ProgAvanc\simulador-gravitacional\SimuladorGravitacional\SimuladorGravitacional.UI\obj\Debug\SimuladorGravitacional.UI.csproj.AssemblyReference.cache
+C:\Users\guird\OneDrive\Desktop\ProgAvanc\simulador-gravitacional\SimuladorGravitacional\SimuladorGravitacional.UI\obj\Debug\SimuladorGravitacional.UI.MainForm.resources
+C:\Users\guird\OneDrive\Desktop\ProgAvanc\simulador-gravitacional\SimuladorGravitacional\SimuladorGravitacional.UI\obj\Debug\SimuladorGravitacional.UI.Properties.Resources.resources
+C:\Users\guird\OneDrive\Desktop\ProgAvanc\simulador-gravitacional\SimuladorGravitacional\SimuladorGravitacional.UI\obj\Debug\SimuladorGravitacional.UI.csproj.GenerateResource.cache
+C:\Users\guird\OneDrive\Desktop\ProgAvanc\simulador-gravitacional\SimuladorGravitacional\SimuladorGravitacional.UI\obj\Debug\SimuladorGravitacional.UI.csproj.CoreCompileInputs.cache
+C:\Users\guird\OneDrive\Desktop\ProgAvanc\simulador-gravitacional\SimuladorGravitacional\SimuladorGravitacional.UI\obj\Debug\Simulado.5BC7F137.Up2Date
+C:\Users\guird\OneDrive\Desktop\ProgAvanc\simulador-gravitacional\SimuladorGravitacional\SimuladorGravitacional.UI\obj\Debug\SimuladorGravitacional.UI.exe
+C:\Users\guird\OneDrive\Desktop\ProgAvanc\simulador-gravitacional\SimuladorGravitacional\SimuladorGravitacional.UI\obj\Debug\SimuladorGravitacional.UI.pdb
+C:\Users\guird\OneDrive\Desktop\ProgAvanc\simulador-gravitacional\SimuladorGravitacional\SimuladorGravitacional.UI\obj\Debug\SimuladorGravitacional.UI.exe.config

@@ -1,0 +1,9 @@
+C:\Users\guird\OneDrive\Desktop\ProgAvanc\simulador-gravitacional\SimuladorGravitacional\SimuladorGravitacional.Services\bin\Debug\SimuladorGravitacional.Services.dll
+C:\Users\guird\OneDrive\Desktop\ProgAvanc\simulador-gravitacional\SimuladorGravitacional\SimuladorGravitacional.Services\bin\Debug\SimuladorGravitacional.Services.pdb
+C:\Users\guird\OneDrive\Desktop\ProgAvanc\simulador-gravitacional\SimuladorGravitacional\SimuladorGravitacional.Services\bin\Debug\SimuladorGravitacional.Common.dll
+C:\Users\guird\OneDrive\Desktop\ProgAvanc\simulador-gravitacional\SimuladorGravitacional\SimuladorGravitacional.Services\bin\Debug\SimuladorGravitacional.Common.pdb
+C:\Users\guird\OneDrive\Desktop\ProgAvanc\simulador-gravitacional\SimuladorGravitacional\SimuladorGravitacional.Services\obj\Debug\SimuladorGravitacional.Services.csproj.AssemblyReference.cache
+C:\Users\guird\OneDrive\Desktop\ProgAvanc\simulador-gravitacional\SimuladorGravitacional\SimuladorGravitacional.Services\obj\Debug\SimuladorGravitacional.Services.csproj.CoreCompileInputs.cache
+C:\Users\guird\OneDrive\Desktop\ProgAvanc\simulador-gravitacional\SimuladorGravitacional\SimuladorGravitacional.Services\obj\Debug\Simulado.215781DB.Up2Date
+C:\Users\guird\OneDrive\Desktop\ProgAvanc\simulador-gravitacional\SimuladorGravitacional\SimuladorGravitacional.Services\obj\Debug\SimuladorGravitacional.Services.dll
+C:\Users\guird\OneDrive\Desktop\ProgAvanc\simulador-gravitacional\SimuladorGravitacional\SimuladorGravitacional.Services\obj\Debug\SimuladorGravitacional.Services.pdb
